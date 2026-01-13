@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#menu{
+    display: flex;
+    justify-content:space-between;
+
+}
+#logomark img{
+    width: 5vw;
+}
+button{
+    width: 7vw;
+    height: 5vh;
+    color: white;
+    background-color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
