@@ -1,6 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 *{
     margin: 0;
     padding: 0;
+    font-family: "Poppins", sans-serif;
 }
 
 #menu {
@@ -20,7 +23,7 @@
 #menu_menu{
     
     display: flex;
-    gap: 5vw;
+    gap: 0,2 vw;
 }
 
 .box_a{
@@ -35,6 +38,8 @@
 
 .box_a a{
     text-decoration: none;
+    color: black;
+    font-weight: bold;
 }
 .box_a:hover{
     background-color: orangered;
@@ -55,4 +60,123 @@
     border: none;
     cursor: pointer;
     font-weight: bold;
+}
+#hero{
+    background-image: url(./assets/navio.png);
+    background-size: cover;
+    height: 55vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#hero_texto {
+    text-align: center;
+    gap: 50%;
+}
+#hero_texto h2 {
+    color: orangered;
+    font-size: 26px;
+}
+#hero_texto h1{
+    color: white;
+    font-size: 50px;
+}
+#hero_botao {
+    margin-top: 5vh;
+    
+}
+#hero_botao input{
+    width: 20vw;
+    height: 6.5vh;
+    border: none;
+    outline: none;
+    padding-left: 20px;
+    font-size: 11px;
+    font-weight: 200;
+}
+#hero_botao button{
+    background-color: orangered;
+    width: 8vw;
+    height: 6.5vh;
+    border: none;
+    outline: none;
+    color: white;
+    margin-left: -5px;
+    font-size: 11px;
+    font-weight: 200;
+}
+#core{
+    margin-top: 30px;
+    background-color: #ececec;
+    width: 100vw;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+}
+#core_texto{
+    width: 40vw;
+}
+#texto_corpo h4{
+    font-size: 14px;
+    color: orangered;
+}
+#texto_corpo h2{
+    margin-bottom: 1.5vh;
+    color: #1f1f2e
+}
+#texto_corpo p{
+    font-size: 14px;
+    color: #9e9e9F
+
+
+}
+#numeros{
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+    font-weight:800;
+}
+#numeros p{
+    font-size: 12px;
+    font-weight: bold;
+    color: #1f1f2e;
+}
+#numeros span{
+    color: orangered;
+}
+
+#formulario{
+    background-color: orangered;
+    height: 60vh;
+    width: 30vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2vh;
+    
+}
+#formulario input{
+    height: 6vh;
+    width: 70%;
+    border: none;
+    outline: none;
+    padding-left: 1vw;
+    font-size: 12px;
+}
+#formulario button{
+    height: 6vh;
+    width: 74%;
+    border: none;
+    outline: none;
+    background-color: #1f1f2e;
+    color: #9e9e9F;
+    font-size: 12px;
+
 }
